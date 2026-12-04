@@ -18,7 +18,7 @@
 # on every build, and the image and CI compiled with different compilers. Lowered
 # rather than raising the pin because the version appears in eight places in
 # .github/workflows/ci.yml plus the msrv job's name.
-FROM rust:1.95.0-bookworm@sha256:6258907abe69656e41cd992e0b705cdcfabcbbe3db374f92ed2d47121282d4a1 AS builder
+FROM rust:1.100.1-bookworm@sha256:49b7b30d7c9511319995d1d5f6ad7a1859588064d6d8cb67dac487c548d71d86 AS builder
 RUN apt-get update && apt-get install -y --no-install-recommends \
     ca-certificates \
     cmake \
